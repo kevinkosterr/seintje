@@ -134,5 +134,4 @@ export type MotionPreference = "system" | "reduce" | "full";
 
 export type OffsetValue = number | string;
 export type Offset =
-  | OffsetValue
-  | Partial<Record<"top" | "right" | "bottom" | "left", OffsetValue>>;
+  OffsetValue | Partial<Record<"top" | "right" | "bottom" | "left", OffsetValue>>;

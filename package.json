@@ -16,7 +16,7 @@
     "release": "bun run build && bun scripts/publish.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
+    "@biomejs/biome": "^2.6.12",
     "@types/bun": "latest",
     "typescript": "^6.0.3"
   }
